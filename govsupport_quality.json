@@ -1,6 +1,6 @@
 {
   "category": "govsupport",
-  "generated_at": "2026-12-03T03:33:25.077457+00:00",
+  "generated_at": "2026-12-04T05:05:00.087242+00:00",
   "summary": {
     "total_sources": 34,
     "tracked_sources": 10,
@@ -12,11 +12,11 @@
     "not_tracked_sources": 4,
     "skipped_disabled_sources": 20,
     "support_program_notice_events": 3,
-    "application_deadline_events": 26,
+    "application_deadline_events": 28,
     "eligibility_rule_events": 29,
-    "selection_result_events": 0,
-    "unique_program_key_count": 58,
-    "events_with_evidence_url": 58,
+    "selection_result_events": 1,
+    "unique_program_key_count": 61,
+    "events_with_evidence_url": 61,
     "collection_error_count": 5,
     "event_model_source_gap_count": 1
   },
@@ -110,7 +110,7 @@
       "article_count": 3,
       "event_count": 3,
       "latest_event_at": "2026-12-02T11:24:29+00:00",
-      "age_days": 0.67,
+      "age_days": 1.74,
       "latest_title": "2027년 지역산업맞춤형 일자리 지원사업 자치단체 공모",
       "latest_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200140",
       "latest_evidence_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200140",
@@ -295,21 +295,17 @@
       "event_model": "application_deadline",
       "freshness_sla_days": 1,
       "status": "fresh",
-      "article_count": 13,
+      "article_count": 14,
       "event_count": 13,
-      "latest_event_at": "2027-02-24T00:00:00+00:00",
+      "latest_event_at": "2026-12-31T00:00:00+00:00",
       "age_days": 0.0,
-      "latest_title": "서울특별시 서부선 도시철도 민간투자사업 제3자 제안 재공고",
-      "latest_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470975",
-      "latest_evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470975",
-      "latest_program_title": "서울특별시 서부선 도시철도 민간투자사업 제3자 제안 재공고",
-      "latest_program_key": "application-deadline:kr:서울시-지원사업:2027-02-24:서울특별시-서부선-도시철도-민간투자사업-제3자-제안-재공고",
-      "latest_application_deadline": "2027-02-24",
-      "latest_eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
+      "latest_title": "시청각장애인학습지원센터 운영기관 선정 심의결과 공고",
+      "latest_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471629",
+      "latest_evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471629",
+      "latest_program_title": "시청각장애인학습지원센터 운영기관 선정 심의결과 공고",
+      "latest_program_key": "application-deadline:kr:서울시-지원사업:2026-12-31:시청각장애인학습지원센터-운영기관-선정-심의결과-공고",
+      "latest_application_deadline": "2026-12-31",
+      "latest_eligibility_fields": {},
       "latest_selection_result_date": "",
       "latest_selected_count": "",
       "latest_execution_amount": "",
@@ -433,22 +429,22 @@
       "event_model": "eligibility_rule",
       "freshness_sla_days": 2,
       "status": "fresh",
-      "article_count": 15,
-      "event_count": 13,
-      "latest_event_at": "2026-12-03T03:29:40.667867+00:00",
+      "article_count": 17,
+      "event_count": 14,
+      "latest_event_at": "2026-12-04T05:00:54.653796+00:00",
       "age_days": 0.0,
-      "latest_title": "12.2일부터 여전업권 최초로  사잇돌대출이 출시됩니다.",
-      "latest_url": "https://www.fsc.go.kr/no010101/88295",
-      "latest_evidence_url": "https://www.fsc.go.kr/no010101/88295",
-      "latest_program_title": "12.2일부터 여전업권 최초로  사잇돌대출이 출시됩니다.",
-      "latest_program_key": "eligibility-rule:kr:금융위원회:2026-12-03:12-2일부터-여전업권-최초로-사잇돌대출이-출시됩니다",
-      "latest_application_deadline": "",
+      "latest_title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "latest_url": "https://www.fsc.go.kr/no010101/88304",
+      "latest_evidence_url": "https://www.fsc.go.kr/no010101/88304",
+      "latest_program_title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "latest_program_key": "eligibility-rule:kr:금융위원회:2026-12-04:한국형-녹색채권-지침서-가이드라인-개정-발행-여건-개선하고-투자자-신뢰도-높인다",
+      "latest_application_deadline": "2026-01-01",
       "latest_eligibility_fields": {
         "TargetGroup": [
-          "소상공인"
+          "청년"
         ],
         "Region": [
-          "서울"
+          "대전"
         ]
       },
       "latest_selection_result_date": "",
@@ -935,6 +931,282 @@
     {
       "source": "금융위원회",
       "event_model": "application_deadline",
+      "title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "url": "https://www.fsc.go.kr/no010101/88304",
+      "event_at": "2026-01-01T00:00:00+00:00",
+      "application_deadline": "2026-01-01",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "program_key": "application-deadline:kr:금융위원회:2026-01-01:한국형-녹색채권-지침서-가이드라인-개정-발행-여건-개선하고-투자자-신뢰도-높인다",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88304",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "url": "https://www.fsc.go.kr/no010101/88304",
+      "event_at": "2026-12-04T05:00:54.653796+00:00",
+      "application_deadline": "2026-01-01",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-04:한국형-녹색채권-지침서-가이드라인-개정-발행-여건-개선하고-투자자-신뢰도-높인다",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88304",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "url": "https://www.fsc.go.kr/no010101/88308",
+      "event_at": "2026-07-05T00:00:00+00:00",
+      "application_deadline": "2026-07-05",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년",
+          "취약계층",
+          "자영업자"
+        ],
+        "Industry": [
+          "AI",
+          "바이오"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "program_key": "application-deadline:kr:금융위원회:2026-07-05:2027회계연도-금융위원회-소관-예산-9-6조원-수준-확정",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88308",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "url": "https://www.fsc.go.kr/no010101/88308",
+      "event_at": "2026-12-04T05:00:51.637807+00:00",
+      "application_deadline": "2026-07-05",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년",
+          "취약계층",
+          "자영업자"
+        ],
+        "Industry": [
+          "AI",
+          "바이오"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-04:2027회계연도-금융위원회-소관-예산-9-6조원-수준-확정",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88308",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "url": "https://www.fsc.go.kr/no010101/88309",
+      "event_at": "2026-09-06T00:00:00+00:00",
+      "application_deadline": "2026-09-06",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "program_key": "application-deadline:kr:금융위원회:2026-09-06:청년미래적금-2차-가입기간-운영-결과-2차-가입기간-신청자-68-8만명-중-41-4만명-최종-계좌-개설",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88309",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "url": "https://www.fsc.go.kr/no010101/88309",
+      "event_at": "2026-12-04T05:00:50.965055+00:00",
+      "application_deadline": "2026-09-06",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-04:청년미래적금-2차-가입기간-운영-결과-2차-가입기간-신청자-68-8만명-중-41-4만명-최종-계좌-개설",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88309",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "금융위원회 인사보도(사무처장). 금일 등록된 게시글",
+      "url": "https://www.fsc.go.kr/no010101/88313",
+      "event_at": "2026-12-03T00:00:00+00:00",
+      "application_deadline": "2026-12-03",
+      "application_start_date": "2026-12-04",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "금융위원회 인사보도(사무처장). 금일 등록된 게시글",
+      "program_key": "application-deadline:kr:금융위원회:2026-12-03:금융위원회-인사보도-사무처장-금일-등록된-게시글",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88313",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "금융위원회 인사보도(사무처장). 금일 등록된 게시글",
+      "url": "https://www.fsc.go.kr/no010101/88313",
+      "event_at": "2026-12-04T05:00:50.143450+00:00",
+      "application_deadline": "2026-12-03",
+      "application_start_date": "2026-12-04",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "금융위원회 인사보도(사무처장). 금일 등록된 게시글",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-04:금융위원회-인사보도-사무처장-금일-등록된-게시글",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88313",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "서울형 아이돌봄비 지원사업 참여 민간 돌봄 서비스기관 선정결과 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "event_at": "2026-12-04T00:00:00+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "서울형 아이돌봄비 지원사업",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-12-04:서울형-아이돌봄비-지원사업",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "selection_result",
+      "title": "서울형 아이돌봄비 지원사업 참여 민간 돌봄 서비스기관 선정결과 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "event_at": "2026-12-04T00:00:00+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "서울형 아이돌봄비 지원사업",
+      "program_key": "selection-result:kr:서울시-지원사업:서울형-아이돌봄비-지원사업",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "2027년 동료지원쉼터 운영기관 모집 재공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471532",
+      "event_at": "2026-12-08T00:00:00+00:00",
+      "application_deadline": "2026-12-08",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 동료지원쉼터 운영기관 모집 재공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-08:2027년-동료지원쉼터-운영기관-모집-재공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471532",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "시청각장애인학습지원센터 운영기관 선정 심의결과 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471629",
+      "event_at": "2026-12-31T00:00:00+00:00",
+      "application_deadline": "2026-12-31",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "시청각장애인학습지원센터 운영기관 선정 심의결과 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-31:시청각장애인학습지원센터-운영기관-선정-심의결과-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471629",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
       "title": "합동대응단, 미공개 M&A정보 이용 수백억대 부당이득 취득집단 적발",
       "url": "https://www.fsc.go.kr/no010101/88294",
       "event_at": "2026-12-02T00:00:00+00:00",
@@ -947,30 +1219,6 @@
       "program_title": "합동대응단, 미공개 M&A정보 이용 수백억대 부당이득 취득집단 적발",
       "program_key": "application-deadline:kr:금융위원회:2026-12-02:합동대응단-미공개-m-a정보-이용-수백억대-부당이득-취득집단-적발",
       "evidence_url": "https://www.fsc.go.kr/no010101/88294",
-      "evidence_url_present": true
-    },
-    {
-      "source": "금융위원회",
-      "event_model": "eligibility_rule",
-      "title": "12.2일부터 여전업권 최초로  사잇돌대출이 출시됩니다.",
-      "url": "https://www.fsc.go.kr/no010101/88295",
-      "event_at": "2026-12-03T03:29:40.667867+00:00",
-      "application_deadline": "",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "소상공인"
-        ],
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "12.2일부터 여전업권 최초로  사잇돌대출이 출시됩니다.",
-      "program_key": "eligibility-rule:kr:금융위원회:2026-12-03:12-2일부터-여전업권-최초로-사잇돌대출이-출시됩니다",
-      "evidence_url": "https://www.fsc.go.kr/no010101/88295",
       "evidence_url_present": true
     },
     {
@@ -1047,6 +1295,40 @@
     {
       "source": "서울시 지원사업",
       "event_model": "application_deadline",
+      "title": "전용차로 위반 과태료 사전통지서 공시송달 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471313",
+      "event_at": "2026-12-23T00:00:00+00:00",
+      "application_deadline": "2026-12-23",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "전용차로 위반 과태료 사전통지서 공시송달 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-23:전용차로-위반-과태료-사전통지서-공시송달-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471313",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "시립장사시설 관리비 및 재사용료 독촉고지서 송달불능에 따른 공시송달 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471568",
+      "event_at": "2026-12-17T00:00:00+00:00",
+      "application_deadline": "2026-12-17",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "시립장사시설 관리비 및 재사용료 독촉고지서 송달불능에 따른 공시송달 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-17:시립장사시설-관리비-및-재사용료-독촉고지서-송달불능에-따른-공시송달-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471568",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
       "title": "전용차로 위반 과태료 부과 고지서 공시송달 공고",
       "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471341",
       "event_at": "2026-12-31T00:00:00+00:00",
@@ -1106,18 +1388,43 @@
     {
       "source": "서울시 지원사업",
       "event_model": "application_deadline",
-      "title": "전용차로 위반 과태료 사전통지서 공시송달 공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471313",
-      "event_at": "2026-12-23T00:00:00+00:00",
-      "application_deadline": "2026-12-23",
+      "title": "세종대로 등 소나무재선충병 방제 시행공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471579",
+      "event_at": "2026-12-17T00:00:00+00:00",
+      "application_deadline": "2026-12-17",
       "application_start_date": "",
-      "eligibility_fields": {},
+      "eligibility_fields": {
+        "Region": [
+          "세종"
+        ]
+      },
       "selection_result_date": "",
       "selected_count": "",
       "execution_amount": "",
-      "program_title": "전용차로 위반 과태료 사전통지서 공시송달 공고",
-      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-23:전용차로-위반-과태료-사전통지서-공시송달-공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471313",
+      "program_title": "세종대로 등 소나무재선충병 방제 시행공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-17:세종대로-등-소나무재선충병-방제-시행공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471579",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "세종대로 등 소나무재선충병 방제 시행공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471579",
+      "event_at": "2026-12-03T00:00:00+00:00",
+      "application_deadline": "2026-12-17",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "세종"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "세종대로 등 소나무재선충병 방제 시행공고",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-12-03:세종대로-등-소나무재선충병-방제-시행공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471579",
       "evidence_url_present": true
     },
     {
@@ -1501,6 +1808,54 @@
     {
       "source": "서울시 지원사업",
       "event_model": "application_deadline",
+      "title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
+      "event_at": "2026-12-18T00:00:00+00:00",
+      "application_deadline": "2026-12-18",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-18:2027년-서울영커리언스-인턴십-참여기업-모집-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
+      "event_at": "2026-11-30T00:00:00+00:00",
+      "application_deadline": "2026-12-18",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-30:2027년-서울영커리언스-인턴십-참여기업-모집-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
       "title": "전기사업 양수인가 공고",
       "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471199",
       "event_at": "2026-12-29T00:00:00+00:00",
@@ -1555,54 +1910,6 @@
       "program_title": "(재공고)서울특별시 경계선지능인 평생교육 지원센터 민간위탁(재위탁) 수탁기관 모집 공고",
       "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-30:재공고-서울특별시-경계선지능인-평생교육-지원센터-민간위탁-재위탁-수탁기관-모집-공고",
       "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471364",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "application_deadline",
-      "title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
-      "event_at": "2026-12-18T00:00:00+00:00",
-      "application_deadline": "2026-12-18",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "청년"
-        ],
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
-      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-18:2027년-서울영커리언스-인턴십-참여기업-모집-공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "eligibility_rule",
-      "title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
-      "event_at": "2026-11-30T00:00:00+00:00",
-      "application_deadline": "2026-12-18",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "청년"
-        ],
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "2027년 서울영커리언스 인턴십 참여기업 모집 공고",
-      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-30:2027년-서울영커리언스-인턴십-참여기업-모집-공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471303",
       "evidence_url_present": true
     },
     {
@@ -1830,148 +2137,6 @@
       "evidence_url_present": true
     },
     {
-      "source": "서울시 지원사업",
-      "event_model": "application_deadline",
-      "title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
-      "event_at": "2026-12-14T00:00:00+00:00",
-      "application_deadline": "2026-12-14",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
-      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-14:2027년-서울시-우리아이-안심병원-운영-사업-수행기관-모집-공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "eligibility_rule",
-      "title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
-      "event_at": "2026-11-27T00:00:00+00:00",
-      "application_deadline": "2026-12-14",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
-      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-27:2027년-서울시-우리아이-안심병원-운영-사업-수행기관-모집-공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
-      "evidence_url_present": true
-    },
-    {
-      "source": "금융위원회",
-      "event_model": "application_deadline",
-      "title": "보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다.. 금일 등록된 게시글",
-      "url": "https://www.fsc.go.kr/no010101/88236",
-      "event_at": "2026-01-04T00:00:00+00:00",
-      "application_deadline": "2026-01-04",
-      "application_start_date": "2026-11-26",
-      "eligibility_fields": {
-        "Industry": [
-          "AI"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다.. 금일 등록된 게시글",
-      "program_key": "application-deadline:kr:금융위원회:2026-01-04:보험-판매수수료의-과도한-경쟁을-억제하여-소비자의-보험료-부담을-낮추겠습니다-금일-등록된-게시글",
-      "evidence_url": "https://www.fsc.go.kr/no010101/88236",
-      "evidence_url_present": true
-    },
-    {
-      "source": "금융위원회",
-      "event_model": "eligibility_rule",
-      "title": "보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다.. 금일 등록된 게시글",
-      "url": "https://www.fsc.go.kr/no010101/88236",
-      "event_at": "2026-11-26T13:36:42.642628+00:00",
-      "application_deadline": "2026-01-04",
-      "application_start_date": "2026-11-26",
-      "eligibility_fields": {
-        "Industry": [
-          "AI"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다.. 금일 등록된 게시글",
-      "program_key": "eligibility-rule:kr:금융위원회:2026-11-26:보험-판매수수료의-과도한-경쟁을-억제하여-소비자의-보험료-부담을-낮추겠습니다-금일-등록된-게시글",
-      "evidence_url": "https://www.fsc.go.kr/no010101/88236",
-      "evidence_url_present": true
-    },
-    {
-      "source": "금융위원회",
-      "event_model": "application_deadline",
-      "title": "AI 친화적인 금융공공데이터를 추가로 개방합니다. 금일 등록된 게시글",
-      "url": "https://www.fsc.go.kr/no010101/88237",
-      "event_at": "2026-11-27T00:00:00+00:00",
-      "application_deadline": "2026-11-27",
-      "application_start_date": "2026-11-26",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "소상공인",
-          "중소기업",
-          "스타트업",
-          "청년",
-          "취약계층",
-          "자영업자"
-        ],
-        "Industry": [
-          "AI"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "AI 친화적인 금융공공데이터를 추가로 개방합니다. 금일 등록된 게시글",
-      "program_key": "application-deadline:kr:금융위원회:2026-11-27:ai-친화적인-금융공공데이터를-추가로-개방합니다-금일-등록된-게시글",
-      "evidence_url": "https://www.fsc.go.kr/no010101/88237",
-      "evidence_url_present": true
-    },
-    {
-      "source": "금융위원회",
-      "event_model": "eligibility_rule",
-      "title": "AI 친화적인 금융공공데이터를 추가로 개방합니다. 금일 등록된 게시글",
-      "url": "https://www.fsc.go.kr/no010101/88237",
-      "event_at": "2026-11-26T13:36:40.411647+00:00",
-      "application_deadline": "2026-11-27",
-      "application_start_date": "2026-11-26",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "소상공인",
-          "중소기업",
-          "스타트업",
-          "청년",
-          "취약계층",
-          "자영업자"
-        ],
-        "Industry": [
-          "AI"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "AI 친화적인 금융공공데이터를 추가로 개방합니다. 금일 등록된 게시글",
-      "program_key": "eligibility-rule:kr:금융위원회:2026-11-26:ai-친화적인-금융공공데이터를-추가로-개방합니다-금일-등록된-게시글",
-      "evidence_url": "https://www.fsc.go.kr/no010101/88237",
-      "evidence_url_present": true
-    },
-    {
       "source": "농림축산식품부",
       "event_model": "eligibility_rule",
       "title": "농촌 재능나눔 우수 활동자 포상·격려",
@@ -2031,6 +2196,48 @@
     {
       "source": "서울시 지원사업",
       "event_model": "application_deadline",
+      "title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
+      "event_at": "2026-12-14T00:00:00+00:00",
+      "application_deadline": "2026-12-14",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-14:2027년-서울시-우리아이-안심병원-운영-사업-수행기관-모집-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
+      "event_at": "2026-11-27T00:00:00+00:00",
+      "application_deadline": "2026-12-14",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "『2027년 서울시 우리아이 안심병원 운영 사업』수행기관 모집 공고",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-27:2027년-서울시-우리아이-안심병원-운영-사업-수행기관-모집-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471091",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
       "title": "2027년 평화문화진지 창작스튜디오 제10기 입주작가 모집 안내",
       "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471161",
       "event_at": "2026-12-07T00:00:00+00:00",
@@ -2067,149 +2274,6 @@
       "program_title": "K-푸드 제1 시장 미국에서  ‘글로벌 대도약’ 깃발 올렸다",
       "program_key": "eligibility-rule:kr:농림축산식품부:2026-11-20:k-푸드-제1-시장-미국에서-글로벌-대도약-깃발-올렸다",
       "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582336/artclView.do",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "application_deadline",
-      "title": "서울특별시 서부선 도시철도 민간투자사업 제3자 제안 재공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470975",
-      "event_at": "2027-02-24T00:00:00+00:00",
-      "application_deadline": "2027-02-24",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "서울특별시 서부선 도시철도 민간투자사업 제3자 제안 재공고",
-      "program_key": "application-deadline:kr:서울시-지원사업:2027-02-24:서울특별시-서부선-도시철도-민간투자사업-제3자-제안-재공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470975",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "eligibility_rule",
-      "title": "서울특별시 서부선 도시철도 민간투자사업 제3자 제안 재공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470975",
-      "event_at": "2026-11-26T00:00:00+00:00",
-      "application_deadline": "2027-02-24",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "서울특별시 서부선 도시철도 민간투자사업 제3자 제안 재공고",
-      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-26:서울특별시-서부선-도시철도-민간투자사업-제3자-제안-재공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470975",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "application_deadline",
-      "title": "2026년 제2차 서울시 규제혁신 아이디어 공모전 최종 수상작 공개",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471086",
-      "event_at": "2026-12-08T00:00:00+00:00",
-      "application_deadline": "2026-12-08",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "2026년 제2차 서울시 규제혁신 아이디어 공모전 최종 수상작 공개",
-      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-08:2026년-제2차-서울시-규제혁신-아이디어-공모전-최종-수상작-공개",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471086",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "eligibility_rule",
-      "title": "2026년 제2차 서울시 규제혁신 아이디어 공모전 최종 수상작 공개",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471086",
-      "event_at": "2026-11-26T00:00:00+00:00",
-      "application_deadline": "2026-12-08",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "2026년 제2차 서울시 규제혁신 아이디어 공모전 최종 수상작 공개",
-      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-26:2026년-제2차-서울시-규제혁신-아이디어-공모전-최종-수상작-공개",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471086",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "application_deadline",
-      "title": "2026년 가맹사업 정보공개서 등록의무 위반에 대한 과태료 사전통지 공시송달",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470862",
-      "event_at": "2026-12-21T00:00:00+00:00",
-      "application_deadline": "2026-12-21",
-      "application_start_date": "",
-      "eligibility_fields": {},
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "2026년 가맹사업 정보공개서 등록의무 위반에 대한 과태료 사전통지 공시송달",
-      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-21:2026년-가맹사업-정보공개서-등록의무-위반에-대한-과태료-사전통지-공시송달",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=470862",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "application_deadline",
-      "title": "서울패션허브 민간위탁 적격자 심의결과 공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471127",
-      "event_at": "2026-12-11T00:00:00+00:00",
-      "application_deadline": "2026-12-11",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "서울패션허브 민간위탁 적격자 심의결과 공고",
-      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-11:서울패션허브-민간위탁-적격자-심의결과-공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471127",
-      "evidence_url_present": true
-    },
-    {
-      "source": "서울시 지원사업",
-      "event_model": "eligibility_rule",
-      "title": "서울패션허브 민간위탁 적격자 심의결과 공고",
-      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471127",
-      "event_at": "2026-11-26T00:00:00+00:00",
-      "application_deadline": "2026-12-11",
-      "application_start_date": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      },
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "program_title": "서울패션허브 민간위탁 적격자 심의결과 공고",
-      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-11-26:서울패션허브-민간위탁-적격자-심의결과-공고",
-      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471127",
       "evidence_url_present": true
     }
   ],
