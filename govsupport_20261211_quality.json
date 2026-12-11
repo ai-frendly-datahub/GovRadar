@@ -1,0 +1,2547 @@
+{
+  "category": "govsupport",
+  "generated_at": "2026-12-11T20:36:04.481945+00:00",
+  "summary": {
+    "total_sources": 34,
+    "tracked_sources": 10,
+    "fresh_sources": 3,
+    "stale_sources": 1,
+    "missing_sources": 6,
+    "missing_event_sources": 0,
+    "unknown_event_date_sources": 0,
+    "not_tracked_sources": 4,
+    "skipped_disabled_sources": 20,
+    "support_program_notice_events": 3,
+    "application_deadline_events": 33,
+    "eligibility_rule_events": 29,
+    "selection_result_events": 1,
+    "unique_program_key_count": 65,
+    "events_with_evidence_url": 66,
+    "collection_error_count": 5,
+    "event_model_source_gap_count": 1
+  },
+  "sources": [
+    {
+      "source": "정부24 보조금",
+      "source_type": "javascript",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "application_deadline",
+      "freshness_sla_days": 1,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "https://www.gov.kr/robots.txt User-agent: * Disallow: / 이고, 이 공고 URL은 Allow 예외에 없다.",
+      "reenable_gate": "robots.txt가 이 URL을 Allow 한 뒤에만 다시 켠다. Disallow를 우회하지 않는다.",
+      "errors": []
+    },
+    {
+      "source": "K-Startup 선정결과 후보",
+      "source_type": "javascript",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "selection_result",
+      "freshness_sla_days": 7,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "Backlog source only: selection result parser and fixture coverage are not ready.",
+      "reenable_gate": "Enable after browser fixture test, selection_result parser, and evidence URL checks pass.",
+      "errors": []
+    },
+    {
+      "source": "정책브리핑",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "support_program_notice",
+      "freshness_sla_days": 2,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "정책브리핑 RSS(/rss/policy.xml)가 404이고, 공식 페이지가 RSS 서비스 중단을 안내한다.",
+      "reenable_gate": "키 없는 공개 RSS 또는 공고 피드가 항목을 돌려주면 다시 켠다. Cloudflare 우회는 하지 않는다.",
+      "errors": []
+    },
+    {
+      "source": "고용노동부 공지",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "support_program_notice",
+      "freshness_sla_days": 2,
+      "status": "stale",
+      "article_count": 3,
+      "event_count": 3,
+      "latest_event_at": "2026-12-08T10:23:36+00:00",
+      "age_days": 3.43,
+      "latest_title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "latest_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
+      "latest_evidence_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
+      "latest_program_title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "latest_program_key": "support-program-notice:kr:고용노동부-공지:2026-12-08:2027년도-청년일자리도약장려금-사업-민간위탁-운영기관-모집-공고",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      },
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "고용노동부 정책",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "support_program_notice",
+      "freshness_sla_days": 2,
+      "status": "missing",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "고용노동부 입법예고",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "eligibility_rule",
+      "freshness_sla_days": 2,
+      "status": "missing",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "소상공인시장진흥공단",
+      "source_type": "javascript",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "eligibility_rule",
+      "freshness_sla_days": 1,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "https://www.semas.or.kr/robots.txt User-agent: * Disallow: / 이고, Allow : /$ 는 루트만 허용한다.",
+      "reenable_gate": "robots.txt가 /web/board/ 공고 목록을 Allow 한 뒤에만 다시 켠다. Disallow를 우회하지 않는다.",
+      "errors": []
+    },
+    {
+      "source": "K-Startup 지원사업 공고 API",
+      "source_type": "api",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "support_program_notice",
+      "freshness_sla_days": 2,
+      "status": "missing",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": [
+        "K-Startup 지원사업 공고 API: skipped_missing_env DATA_GO_KR_KSTARTUP_SERVICE_KEY"
+      ]
+    },
+    {
+      "source": "보조금24 공공서비스 API",
+      "source_type": "api",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "eligibility_rule",
+      "freshness_sla_days": 2,
+      "status": "missing",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": [
+        "보조금24 공공서비스 API: skipped_missing_env DATA_GO_KR_SUBSIDY24_SERVICE_KEY"
+      ]
+    },
+    {
+      "source": "기업마당 지원사업 공고 API",
+      "source_type": "api",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "support_program_notice",
+      "freshness_sla_days": 2,
+      "status": "missing",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": [
+        "기업마당 지원사업 공고 API: skipped_missing_env DATA_GO_KR_BIZINFO_SERVICE_KEY"
+      ]
+    },
+    {
+      "source": "서울시 지원사업",
+      "source_type": "public_page",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "application_deadline",
+      "freshness_sla_days": 1,
+      "status": "fresh",
+      "article_count": 23,
+      "event_count": 22,
+      "latest_event_at": "2027-03-12T00:00:00+00:00",
+      "age_days": 0.0,
+      "latest_title": "상속인 없는 500만원 이하 재산의 처리 공고",
+      "latest_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471921",
+      "latest_evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471921",
+      "latest_program_title": "상속인 없는 500만원 이하 재산의 처리 공고",
+      "latest_program_key": "application-deadline:kr:서울시-지원사업:2027-03-12:상속인-없는-500만원-이하-재산의-처리-공고",
+      "latest_application_deadline": "2027-03-12",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "서울시 정책뉴스",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "application_deadline",
+      "freshness_sla_days": 1,
+      "status": "fresh",
+      "article_count": 3,
+      "event_count": 2,
+      "latest_event_at": "2026-12-30T00:00:00+00:00",
+      "age_days": 0.0,
+      "latest_title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
+      "latest_url": "https://news.seoul.go.kr/gov/archives/582230",
+      "latest_evidence_url": "https://news.seoul.go.kr/gov/archives/582230",
+      "latest_program_title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
+      "latest_program_key": "application-deadline:kr:서울시-정책뉴스:2026-12-30:이산가족-우리-가족이자-이웃입니다-웹툰-전시-개최",
+      "latest_application_deadline": "2026-12-30",
+      "latest_eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "서울시 경제",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "support_program_notice",
+      "freshness_sla_days": 2,
+      "status": "missing",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "행정안전부",
+      "source_type": "javascript",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "official_notice",
+      "freshness_sla_days": 2,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "브라우저 수집이 15초 타임아웃으로 크롤 헬스 임계값에 걸렸고, 키 없는 공개 RSS를 찾지 못했다.",
+      "reenable_gate": "공개 RSS 또는 공고 목록을 안정적으로 돌려주는 공식 엔드포인트 확인 후에만 다시 켠다.",
+      "errors": []
+    },
+    {
+      "source": "보건복지부",
+      "source_type": "javascript",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "eligibility_rule",
+      "freshness_sla_days": 2,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "브라우저 수집이 15초 타임아웃으로 크롤 헬스 임계값에 걸렸고, 키 없는 공개 RSS를 찾지 못했다.",
+      "reenable_gate": "공개 RSS 또는 공고 목록을 안정적으로 돌려주는 공식 엔드포인트 확인 후에만 다시 켠다.",
+      "errors": []
+    },
+    {
+      "source": "금융위원회",
+      "source_type": "javascript",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "eligibility_rule",
+      "freshness_sla_days": 2,
+      "status": "fresh",
+      "article_count": 11,
+      "event_count": 10,
+      "latest_event_at": "2026-12-11T20:32:33.284543+00:00",
+      "age_days": 0.0,
+      "latest_title": "2026년 11월 가계대출 동향(잠정) 및  ｢가계부채 점검회의｣ 개최",
+      "latest_url": "https://www.fsc.go.kr/no010101/88341",
+      "latest_evidence_url": "https://www.fsc.go.kr/no010101/88341",
+      "latest_program_title": "2026년 11월 가계대출 동향(잠정) 및  ｢가계부채 점검회의｣ 개최",
+      "latest_program_key": "eligibility-rule:kr:금융위원회:2026-12-11:2026년-11월-가계대출-동향-잠정-및-가계부채-점검회의-개최",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {
+        "TargetGroup": [
+          "취약계층"
+        ],
+        "Region": [
+          "경기"
+        ]
+      },
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "농림축산식품부",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": false,
+      "event_model": "official_notice",
+      "freshness_sla_days": 2,
+      "status": "not_tracked",
+      "article_count": 10,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "국토교통부",
+      "source_type": "javascript",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "official_notice",
+      "freshness_sla_days": 2,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "Official browser endpoint resets connections in the current collection runtime.",
+      "reenable_gate": "Re-enable after a stable RSS/API endpoint or approved browser flow returns notice links without connection resets.",
+      "errors": []
+    },
+    {
+      "source": "r/korea",
+      "source_type": "reddit",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "Reddit JSON API가 403을 반환한다. 공개 .rss는 정부 공고 피드가 아니다.",
+      "reenable_gate": "Reddit 앱 등록(https://www.reddit.com/prefs/apps) 후 환경 변수 이름으로만 자격 증명을 넘긴 수집기가 붙으면 다시 검토한다.",
+      "errors": []
+    },
+    {
+      "source": "r/smallbusiness",
+      "source_type": "reddit",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "Reddit JSON API가 403을 반환한다.",
+      "reenable_gate": "Reddit 앱 등록(https://www.reddit.com/prefs/apps) 후 환경 변수 이름으로만 자격 증명을 넘긴 수집기가 붙으면 다시 검토한다.",
+      "errors": []
+    },
+    {
+      "source": "r/startups",
+      "source_type": "reddit",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "Reddit JSON API가 403을 반환한다.",
+      "reenable_gate": "Reddit 앱 등록(https://www.reddit.com/prefs/apps) 후 환경 변수 이름으로만 자격 증명을 넘긴 수집기가 붙으면 다시 검토한다.",
+      "errors": []
+    },
+    {
+      "source": "r/Entrepreneur",
+      "source_type": "reddit",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "Reddit JSON API가 403을 반환한다.",
+      "reenable_gate": "Reddit 앱 등록(https://www.reddit.com/prefs/apps) 후 환경 변수 이름으로만 자격 증명을 넘긴 수집기가 붙으면 다시 검토한다.",
+      "errors": []
+    },
+    {
+      "source": "TechCrunch Startups",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "not_tracked",
+      "article_count": 1,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "한국경제 경제",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "한국경제 이용약관 제19조가 사전 서면 허가 없는 자동 수집(크롤러·스크레이퍼)과 AI 학습 이용을 허용하지 않는다(저작권 검토 보류, 2026-10-29).",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "한국경제 정치",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "한국경제 이용약관 제19조가 사전 서면 허가 없는 자동 수집(크롤러·스크레이퍼)과 AI 학습 이용을 허용하지 않는다(저작권 검토 보류, 2026-10-29).",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "매일경제 정치",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "언론사 자동 수집 정책에 따라 수집 중지",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "매일경제 경제정책",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "언론사 자동 수집 정책에 따라 수집 중지",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "동아일보 경제",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "언론사 자동 수집 정책에 따라 수집 중지",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "경향신문 경제",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "언론사 자동 수집 정책에 따라 수집 중지",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "한겨레 경제",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "언론사 자동 수집 정책에 따라 수집 중지",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "서울경제 경제",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "서울경제 이용약관 제11조가 크롤링·스크래핑·AI 학습 데이터 이용을 서면 허가 없이 금지한다(저작권 검토 보류, 2026-10-29).",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "SBS 뉴스 정치",
+      "source_type": "rss",
+      "enabled": false,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "skipped_disabled",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": "언론사 자동 수집 정책에 따라 수집 중지",
+      "reenable_gate": null,
+      "errors": []
+    },
+    {
+      "source": "K-GAPI 공공API 현황분석",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "not_tracked",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": [
+        "K-GAPI 공공API 현황분석: skipped_robots robots.txt disallows /hollobit/K-GAPI/commits/main.atom"
+      ]
+    },
+    {
+      "source": "Awesome MCP Korea",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": false,
+      "event_model": "",
+      "freshness_sla_days": null,
+      "status": "not_tracked",
+      "article_count": 0,
+      "event_count": 0,
+      "latest_event_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_evidence_url": "",
+      "latest_program_title": "",
+      "latest_program_key": "",
+      "latest_application_deadline": "",
+      "latest_eligibility_fields": {},
+      "latest_selection_result_date": "",
+      "latest_selected_count": "",
+      "latest_execution_amount": "",
+      "skip_reason": null,
+      "reenable_gate": null,
+      "errors": [
+        "Awesome MCP Korea: skipped_robots robots.txt disallows /darjeeling/awesome-mcp-korea/commits/main.atom"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "2026년 11월 가계대출 동향(잠정) 및  ｢가계부채 점검회의｣ 개최",
+      "url": "https://www.fsc.go.kr/no010101/88341",
+      "event_at": "2026-12-11T20:32:33.284543+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "취약계층"
+        ],
+        "Region": [
+          "경기"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2026년 11월 가계대출 동향(잠정) 및  ｢가계부채 점검회의｣ 개최",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-11:2026년-11월-가계대출-동향-잠정-및-가계부채-점검회의-개최",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88341",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "전금업·온투업 등 중소 금융사가 최근 심화되는 침해위협에 효과적으로 대응토록 보안규율과 지원제도를 획기적으로 개선하겠습니다.",
+      "url": "https://www.fsc.go.kr/no010101/88342",
+      "event_at": "2026-12-11T20:32:30.891889+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Industry": [
+          "AI"
+        ],
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "전금업·온투업 등 중소 금융사가 최근 심화되는 침해위협에 효과적으로 대응토록 보안규율과 지원제도를 획기적으로 개선하겠습니다.",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-11:전금업-온투업-등-중소-금융사가-최근-심화되는-침해위협에-효과적으로-대응토록-보안규율과-지원제도를-획기적으로-개선하겠습니다",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88342",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+      "url": "https://www.fsc.go.kr/no010101/88344",
+      "event_at": "2026-11-30T00:00:00+00:00",
+      "application_deadline": "2026-11-30",
+      "application_start_date": "2026-12-10",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "서울",
+          "경기",
+          "인천",
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+      "program_key": "application-deadline:kr:금융위원회:2026-11-30:주택공급-통합지원센터-개소-민간정비현장-밀착지원으로-사업-전-주기-맞춤-지원",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88344",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+      "url": "https://www.fsc.go.kr/no010101/88344",
+      "event_at": "2026-12-11T20:32:29.451812+00:00",
+      "application_deadline": "2026-11-30",
+      "application_start_date": "2026-12-10",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "서울",
+          "경기",
+          "인천",
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-11:주택공급-통합지원센터-개소-민간정비현장-밀착지원으로-사업-전-주기-맞춤-지원",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88344",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
+      "url": "https://www.fsc.go.kr/no010101/88352",
+      "event_at": "2026-12-11T20:32:26.817479+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Industry": [
+          "AI"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-11:금융위원회-정부혁신-국민제안창구-로-국민의-목소리를-듣습니다",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88352",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "application_deadline",
+      "title": "농림축산식품부, 2027년 공동영농 확산지원 사업대상자 공모",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582585/artclView.do",
+      "event_at": "2027-01-14T00:00:00+00:00",
+      "application_deadline": "2027-01-14",
+      "application_start_date": "2026-12-11",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산"
+        ],
+        "Region": [
+          "강원",
+          "전북",
+          "전남",
+          "경북"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "농림축산식품부, 2027년 공동영농 확산지원 사업대상자 공모",
+      "program_key": "application-deadline:kr:농림축산식품부:2027-01-14:농림축산식품부-2027년-공동영농-확산지원-사업대상자-공모",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582585/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "농림축산식품부, 2027년 공동영농 확산지원 사업대상자 공모",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582585/artclView.do",
+      "event_at": "2026-12-11T08:05:54.666000+00:00",
+      "application_deadline": "2027-01-14",
+      "application_start_date": "2026-12-11",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산"
+        ],
+        "Region": [
+          "강원",
+          "전북",
+          "전남",
+          "경북"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "농림축산식품부, 2027년 공동영농 확산지원 사업대상자 공모",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-12-11:농림축산식품부-2027년-공동영농-확산지원-사업대상자-공모",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582585/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "상속인 없는 500만원 이하 재산의 처리 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471921",
+      "event_at": "2027-03-12T00:00:00+00:00",
+      "application_deadline": "2027-03-12",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "상속인 없는 500만원 이하 재산의 처리 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2027-03-12:상속인-없는-500만원-이하-재산의-처리-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471921",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "무연고 사망자 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471884",
+      "event_at": "2027-01-11T00:00:00+00:00",
+      "application_deadline": "2027-01-11",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "무연고 사망자 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2027-01-11:무연고-사망자-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471884",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "무연고 사망자 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471885",
+      "event_at": "2027-01-11T00:00:00+00:00",
+      "application_deadline": "2027-01-11",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "무연고 사망자 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2027-01-11:무연고-사망자-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471885",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "무연고 사망자 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471979",
+      "event_at": "2027-01-10T00:00:00+00:00",
+      "application_deadline": "2027-01-10",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "무연고 사망자 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2027-01-10:무연고-사망자-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471979",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "송미령 농림축산식품부 장관, 제주 우박 피해상황 점검 및 농가 위로",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582574/artclView.do",
+      "event_at": "2026-12-10T23:42:34.181000+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산"
+        ],
+        "Region": [
+          "제주"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "송미령 농림축산식품부 장관, 제주 우박 피해상황 점검 및 농가 위로",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-12-10:송미령-농림축산식품부-장관-제주-우박-피해상황-점검-및-농가-위로",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582574/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "국민성장펀드 출범 1주년을 맞아  1년간 성과를 점검하고, 2027년도 운용방향과 3차 주력 프로젝트를 논의하였습니다.",
+      "url": "https://www.fsc.go.kr/no010101/88337",
+      "event_at": "2026-12-10T19:18:31.621675+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "스타트업",
+          "청년"
+        ],
+        "BusinessStage": [
+          "창업기업"
+        ],
+        "Industry": [
+          "AI"
+        ],
+        "Region": [
+          "서울",
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "국민성장펀드 출범 1주년을 맞아  1년간 성과를 점검하고, 2027년도 운용방향과 3차 주력 프로젝트를 논의하였습니다.",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-10:국민성장펀드-출범-1주년을-맞아-1년간-성과를-점검하고-2027년도-운용방향과-3차-주력-프로젝트를-논의하였습니다",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88337",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "2026년 하반기 장애인 자립생활주택 신규 운영사업자 모집 재공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471910",
+      "event_at": "2026-12-17T00:00:00+00:00",
+      "application_deadline": "2026-12-17",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2026년 하반기 장애인 자립생활주택 신규 운영사업자 모집 재공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-17:2026년-하반기-장애인-자립생활주택-신규-운영사업자-모집-재공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471910",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "2027년 서울엄마아빠택시 지원사업 추가 사업자 모집 재공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471981",
+      "event_at": "2026-12-16T00:00:00+00:00",
+      "application_deadline": "2026-12-16",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울엄마아빠택시 지원사업 추가 사업자 모집 재공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-16:2027년-서울엄마아빠택시-지원사업-추가-사업자-모집-재공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471981",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "2027년 서울엄마아빠택시 지원사업 추가 사업자 모집 재공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471981",
+      "event_at": "2026-12-10T00:00:00+00:00",
+      "application_deadline": "2026-12-16",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울엄마아빠택시 지원사업 추가 사업자 모집 재공고",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-12-10:2027년-서울엄마아빠택시-지원사업-추가-사업자-모집-재공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471981",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "전용차로 위반 과태료 사전통지서 공시송달 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471649",
+      "event_at": "2026-12-30T00:00:00+00:00",
+      "application_deadline": "2026-12-30",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "전용차로 위반 과태료 사전통지서 공시송달 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-30:전용차로-위반-과태료-사전통지서-공시송달-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471649",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "전용차로 위반 과태료 독촉고지서 공시송달 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471650",
+      "event_at": "2026-12-31T00:00:00+00:00",
+      "application_deadline": "2026-12-31",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "전용차로 위반 과태료 독촉고지서 공시송달 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-31:전용차로-위반-과태료-독촉고지서-공시송달-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471650",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "녹색교통지역 운행제한 위반과태료 부과고지서 공시송달 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471969",
+      "event_at": "2026-12-24T00:00:00+00:00",
+      "application_deadline": "2026-12-24",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "녹색교통지역 운행제한 위반과태료 부과고지서 공시송달 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-24:녹색교통지역-운행제한-위반과태료-부과고지서-공시송달-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471969",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "지방보조사업자 보조사업 실적 보고 및 보조금 반환요청 공시송달 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471917",
+      "event_at": "2026-12-27T00:00:00+00:00",
+      "application_deadline": "2026-12-27",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "지방보조사업자 보조사업 실적 보고 및 보조금 반환요청 공시송달 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-27:지방보조사업자-보조사업-실적-보고-및-보조금-반환요청-공시송달-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471917",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "「2027년 정신질환자 주거지원사업 서비스제공기관」 보조사업자 선정심의 결과 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471982",
+      "event_at": "2026-12-16T00:00:00+00:00",
+      "application_deadline": "2026-12-16",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "「2027년 정신질환자 주거지원사업 서비스제공기관」 보조사업자 선정심의 결과 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-16:2027년-정신질환자-주거지원사업-서비스제공기관-보조사업자-선정심의-결과-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471982",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "녹색교통 운행제한 위반 과태료 부과 독촉고지서 공시송달 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471974",
+      "event_at": "2026-12-24T00:00:00+00:00",
+      "application_deadline": "2026-12-24",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "녹색교통 운행제한 위반 과태료 부과 독촉고지서 공시송달 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-24:녹색교통-운행제한-위반-과태료-부과-독촉고지서-공시송달-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471974",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "新산업 창업지원·모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
+      "url": "https://www.fsc.go.kr/no010101/88318",
+      "event_at": "2026-06-08T00:00:00+00:00",
+      "application_deadline": "2026-06-08",
+      "application_start_date": "2026-12-07",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "중소기업",
+          "청년"
+        ],
+        "BusinessStage": [
+          "창업기업",
+          "벤처기업"
+        ],
+        "Industry": [
+          "제조",
+          "콘텐츠",
+          "바이오"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "新산업 창업지원·모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
+      "program_key": "application-deadline:kr:금융위원회:2026-06-08:新산업-창업지원-모태펀드-등-정책성펀드-면책으로-생산적-금융-및-청년-창업-지원",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88318",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "新산업 창업지원·모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
+      "url": "https://www.fsc.go.kr/no010101/88318",
+      "event_at": "2026-12-09T17:42:04.693114+00:00",
+      "application_deadline": "2026-06-08",
+      "application_start_date": "2026-12-07",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "중소기업",
+          "청년"
+        ],
+        "BusinessStage": [
+          "창업기업",
+          "벤처기업"
+        ],
+        "Industry": [
+          "제조",
+          "콘텐츠",
+          "바이오"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "新산업 창업지원·모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-09:新산업-창업지원-모태펀드-등-정책성펀드-면책으로-생산적-금융-및-청년-창업-지원",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88318",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "무연고 사망자 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471883",
+      "event_at": "2027-01-08T00:00:00+00:00",
+      "application_deadline": "2027-01-08",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "무연고 사망자 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2027-01-08:무연고-사망자-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471883",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "2027년 서울시 마을기업 육성 사업 모집 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471869",
+      "event_at": "2026-12-23T00:00:00+00:00",
+      "application_deadline": "2026-12-23",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울시 마을기업 육성 사업 모집 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-23:2027년-서울시-마을기업-육성-사업-모집-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471869",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "2027년 서울시 마을기업 육성 사업 모집 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471869",
+      "event_at": "2026-12-09T00:00:00+00:00",
+      "application_deadline": "2026-12-23",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울시 마을기업 육성 사업 모집 공고",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-12-09:2027년-서울시-마을기업-육성-사업-모집-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471869",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "AI 제품, 현장 실증을 넘어 시장으로, 농식품부 장관, 신속상용화 기업 간담회 개최",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582553/artclView.do",
+      "event_at": "2026-12-08T23:53:25.660000+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산",
+          "AI",
+          "바이오"
+        ],
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "AI 제품, 현장 실증을 넘어 시장으로, 농식품부 장관, 신속상용화 기업 간담회 개최",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-12-08:ai-제품-현장-실증을-넘어-시장으로-농식품부-장관-신속상용화-기업-간담회-개최",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582553/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "url": "https://www.fsc.go.kr/no010101/88309",
+      "event_at": "2026-09-06T00:00:00+00:00",
+      "application_deadline": "2026-09-06",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "program_key": "application-deadline:kr:금융위원회:2026-09-06:청년미래적금-2차-가입기간-운영-결과-2차-가입기간-신청자-68-8만명-중-41-4만명-최종-계좌-개설",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88309",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "url": "https://www.fsc.go.kr/no010101/88309",
+      "event_at": "2026-12-08T15:14:12.060545+00:00",
+      "application_deadline": "2026-09-06",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-08:청년미래적금-2차-가입기간-운영-결과-2차-가입기간-신청자-68-8만명-중-41-4만명-최종-계좌-개설",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88309",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "금융위원회 인사보도(사무처장)",
+      "url": "https://www.fsc.go.kr/no010101/88313",
+      "event_at": "2026-12-03T00:00:00+00:00",
+      "application_deadline": "2026-12-03",
+      "application_start_date": "2026-12-04",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "금융위원회 인사보도(사무처장)",
+      "program_key": "application-deadline:kr:금융위원회:2026-12-03:금융위원회-인사보도-사무처장",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88313",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "금융위원회 인사보도(사무처장)",
+      "url": "https://www.fsc.go.kr/no010101/88313",
+      "event_at": "2026-12-08T15:14:10.440725+00:00",
+      "application_deadline": "2026-12-03",
+      "application_start_date": "2026-12-04",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "금융위원회 인사보도(사무처장)",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-08:금융위원회-인사보도-사무처장",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88313",
+      "evidence_url_present": true
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
+      "event_at": "2026-12-08T10:23:36+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "program_key": "support-program-notice:kr:고용노동부-공지:2026-12-08:2027년도-청년일자리도약장려금-사업-민간위탁-운영기관-모집-공고",
+      "evidence_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
+      "evidence_url_present": true
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "eligibility_rule",
+      "title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
+      "event_at": "2026-12-08T10:23:36+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "program_key": "eligibility-rule:kr:고용노동부-공지:2026-12-08:2027년도-청년일자리도약장려금-사업-민간위탁-운영기관-모집-공고",
+      "evidence_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "서울광역자활센터 직원 채용공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471834",
+      "event_at": "2026-12-23T00:00:00+00:00",
+      "application_deadline": "2026-12-23",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "서울광역자활센터 직원 채용공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-23:서울광역자활센터-직원-채용공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471834",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "서울광역자활센터 직원 채용공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471834",
+      "event_at": "2026-12-08T00:00:00+00:00",
+      "application_deadline": "2026-12-23",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "서울광역자활센터 직원 채용공고",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-12-08:서울광역자활센터-직원-채용공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471834",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "제7차 공항개발 종합계획(안)에 관한 주민 열람 및 의견 청취 공고(제2026-3397호)",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471821",
+      "event_at": "2026-12-21T00:00:00+00:00",
+      "application_deadline": "2026-12-21",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "제7차 공항개발 종합계획(안)에 관한 주민 열람 및 의견 청취 공고(제2026-3397호)",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-21:제7차-공항개발-종합계획-안-에-관한-주민-열람-및-의견-청취-공고-제2026-3397호",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471821",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "url": "https://www.fsc.go.kr/no010101/88308",
+      "event_at": "2026-07-05T00:00:00+00:00",
+      "application_deadline": "2026-07-05",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년",
+          "취약계층",
+          "자영업자"
+        ],
+        "Industry": [
+          "AI",
+          "바이오"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "program_key": "application-deadline:kr:금융위원회:2026-07-05:2027회계연도-금융위원회-소관-예산-9-6조원-수준-확정",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88308",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "url": "https://www.fsc.go.kr/no010101/88308",
+      "event_at": "2026-12-07T14:48:52.589530+00:00",
+      "application_deadline": "2026-07-05",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "소상공인",
+          "중소기업",
+          "청년",
+          "취약계층",
+          "자영업자"
+        ],
+        "Industry": [
+          "AI",
+          "바이오"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-07:2027회계연도-금융위원회-소관-예산-9-6조원-수준-확정",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88308",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "application_deadline",
+      "title": "농식품부, 제주지역 우박 농업피해  신속조사 실시 및 수급 상황 점검 추진",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582525/artclView.do",
+      "event_at": "2026-01-08T00:00:00+00:00",
+      "application_deadline": "2026-01-08",
+      "application_start_date": "2026-12-06",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산"
+        ],
+        "Region": [
+          "광주",
+          "전남",
+          "경북",
+          "경남",
+          "제주"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "농식품부, 제주지역 우박 농업피해  신속조사 실시 및 수급 상황 점검 추진",
+      "program_key": "application-deadline:kr:농림축산식품부:2026-01-08:농식품부-제주지역-우박-농업피해-신속조사-실시-및-수급-상황-점검-추진",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582525/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "농식품부, 제주지역 우박 농업피해  신속조사 실시 및 수급 상황 점검 추진",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582525/artclView.do",
+      "event_at": "2026-12-07T08:48:42.394000+00:00",
+      "application_deadline": "2026-01-08",
+      "application_start_date": "2026-12-06",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산"
+        ],
+        "Region": [
+          "광주",
+          "전남",
+          "경북",
+          "경남",
+          "제주"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "농식품부, 제주지역 우박 농업피해  신속조사 실시 및 수급 상황 점검 추진",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-12-07:농식품부-제주지역-우박-농업피해-신속조사-실시-및-수급-상황-점검-추진",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582525/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "2027년 장애아가족 아동양육지원사업 시행기관 선정 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471723",
+      "event_at": "2027-01-07T00:00:00+00:00",
+      "application_deadline": "2027-01-07",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 장애아가족 아동양육지원사업 시행기관 선정 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2027-01-07:2027년-장애아가족-아동양육지원사업-시행기관-선정-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471723",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "스마트농업 솔루션 5,729호누적 보급·확산 가속화",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582513/artclView.do",
+      "event_at": "2026-12-06T23:44:43.634000+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산",
+          "AI"
+        ],
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "스마트농업 솔루션 5,729호누적 보급·확산 가속화",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-12-06:스마트농업-솔루션-5-729호누적-보급-확산-가속화",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582513/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "백화점‧기차역‧편의점에서부터  유명 맛집까지 우리술 더 가까이",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582511/artclView.do",
+      "event_at": "2026-12-06T23:40:58.558000+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "중소기업"
+        ],
+        "Industry": [
+          "축산",
+          "제조"
+        ],
+        "Region": [
+          "인천"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "백화점‧기차역‧편의점에서부터  유명 맛집까지 우리술 더 가까이",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-12-06:백화점-기차역-편의점에서부터-유명-맛집까지-우리술-더-가까이",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582511/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "application_deadline",
+      "title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "url": "https://www.fsc.go.kr/no010101/88304",
+      "event_at": "2026-01-01T00:00:00+00:00",
+      "application_deadline": "2026-01-01",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "program_key": "application-deadline:kr:금융위원회:2026-01-01:한국형-녹색채권-지침서-가이드라인-개정-발행-여건-개선하고-투자자-신뢰도-높인다",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88304",
+      "evidence_url_present": true
+    },
+    {
+      "source": "금융위원회",
+      "event_model": "eligibility_rule",
+      "title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "url": "https://www.fsc.go.kr/no010101/88304",
+      "event_at": "2026-12-06T12:57:02.305670+00:00",
+      "application_deadline": "2026-01-01",
+      "application_start_date": "2026-12-03",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "대전"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "한국형 녹색채권 지침서(가이드라인) 개정,  발행 여건 개선하고 투자자 신뢰도 높인다",
+      "program_key": "eligibility-rule:kr:금융위원회:2026-12-06:한국형-녹색채권-지침서-가이드라인-개정-발행-여건-개선하고-투자자-신뢰도-높인다",
+      "evidence_url": "https://www.fsc.go.kr/no010101/88304",
+      "evidence_url_present": true
+    },
+    {
+      "source": "TechCrunch Startups",
+      "event_model": "eligibility_rule",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "event_at": "2026-12-04T20:51:06+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Industry": [
+          "AI"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "program_key": "eligibility-rule:us:techcrunch-startups:2026-12-04:india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "evidence_url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "농어촌상생협력기금에 정부 출연 근거 마련 ｢자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법｣ 개정안 본회의 통과",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582490/artclView.do",
+      "event_at": "2026-12-02T23:51:17.438000+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "중소기업"
+        ],
+        "Industry": [
+          "축산"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "농어촌상생협력기금에 정부 출연 근거 마련 ｢자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법｣ 개정안 본회의 통과",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-12-02:농어촌상생협력기금에-정부-출연-근거-마련-자유무역협정-체결에-따른-농어업인-등의-지원에-관한-특별법-개정안-본회의-통과",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582490/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 정책뉴스",
+      "event_model": "application_deadline",
+      "title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
+      "url": "https://news.seoul.go.kr/gov/archives/582230",
+      "event_at": "2026-12-30T00:00:00+00:00",
+      "application_deadline": "2026-12-30",
+      "application_start_date": "2026-12-07",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
+      "program_key": "application-deadline:kr:서울시-정책뉴스:2026-12-30:이산가족-우리-가족이자-이웃입니다-웹툰-전시-개최",
+      "evidence_url": "https://news.seoul.go.kr/gov/archives/582230",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 정책뉴스",
+      "event_model": "eligibility_rule",
+      "title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
+      "url": "https://news.seoul.go.kr/gov/archives/582230",
+      "event_at": "2026-12-01T04:37:15+00:00",
+      "application_deadline": "2026-12-30",
+      "application_start_date": "2026-12-07",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
+      "program_key": "eligibility-rule:kr:서울시-정책뉴스:2026-12-01:이산가족-우리-가족이자-이웃입니다-웹툰-전시-개최",
+      "evidence_url": "https://news.seoul.go.kr/gov/archives/582230",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 정책뉴스",
+      "event_model": "application_deadline",
+      "title": "2027년 서울영커리언스 인턴십 참여기업 모집",
+      "url": "https://news.seoul.go.kr/gov/archives/582190",
+      "event_at": "2026-12-18T00:00:00+00:00",
+      "application_deadline": "2026-12-18",
+      "application_start_date": "2026-11-30",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울영커리언스 인턴십 참여기업 모집",
+      "program_key": "application-deadline:kr:서울시-정책뉴스:2026-12-18:2027년-서울영커리언스-인턴십-참여기업-모집",
+      "evidence_url": "https://news.seoul.go.kr/gov/archives/582190",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 정책뉴스",
+      "event_model": "eligibility_rule",
+      "title": "2027년 서울영커리언스 인턴십 참여기업 모집",
+      "url": "https://news.seoul.go.kr/gov/archives/582190",
+      "event_at": "2026-11-30T06:06:30+00:00",
+      "application_deadline": "2026-12-18",
+      "application_start_date": "2026-11-30",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울영커리언스 인턴십 참여기업 모집",
+      "program_key": "eligibility-rule:kr:서울시-정책뉴스:2026-11-30:2027년-서울영커리언스-인턴십-참여기업-모집",
+      "evidence_url": "https://news.seoul.go.kr/gov/archives/582190",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "시도 및 자동차전용도로 도로열선 설치공사[3권역] 열선 설치 구역 실시간 모니터링 CCTV 설치 예정지점 행정예고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471667",
+      "event_at": "2026-12-14T00:00:00+00:00",
+      "application_deadline": "2026-12-14",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "시도 및 자동차전용도로 도로열선 설치공사[3권역] 열선 설치 구역 실시간 모니터링 CCTV 설치 예정지점 행정예고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-14:시도-및-자동차전용도로-도로열선-설치공사-3권역-열선-설치-구역-실시간-모니터링-cctv-설치-예정지점-행정예고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471667",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "시청각장애인학습지원센터 운영기관 선정 심의결과 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471629",
+      "event_at": "2026-12-31T00:00:00+00:00",
+      "application_deadline": "2026-12-31",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "시청각장애인학습지원센터 운영기관 선정 심의결과 공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-31:시청각장애인학습지원센터-운영기관-선정-심의결과-공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471629",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "2027년 서울시 중증환자 공공이송체계 운영사업 재공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471643",
+      "event_at": "2026-12-11T00:00:00+00:00",
+      "application_deadline": "2026-12-11",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울시 중증환자 공공이송체계 운영사업 재공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-11:2027년-서울시-중증환자-공공이송체계-운영사업-재공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471643",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "2027년 서울시 중증환자 공공이송체계 운영사업 재공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471643",
+      "event_at": "2026-12-04T00:00:00+00:00",
+      "application_deadline": "2026-12-11",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 서울시 중증환자 공공이송체계 운영사업 재공고",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-12-04:2027년-서울시-중증환자-공공이송체계-운영사업-재공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471643",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "시도 및 자동차전용도로 도로열선 설치공사[4권역] 구역 실시간 모니터링 CCTV 설치 예정지점 행정예고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471658",
+      "event_at": "2026-12-14T00:00:00+00:00",
+      "application_deadline": "2026-12-14",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "시도 및 자동차전용도로 도로열선 설치공사[4권역] 구역 실시간 모니터링 CCTV 설치 예정지점 행정예고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-14:시도-및-자동차전용도로-도로열선-설치공사-4권역-구역-실시간-모니터링-cctv-설치-예정지점-행정예고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471658",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "eligibility_rule",
+      "title": "서울형 아이돌봄비 지원사업 참여 민간 돌봄 서비스기관 선정결과 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "event_at": "2026-12-04T00:00:00+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "서울형 아이돌봄비 지원사업",
+      "program_key": "eligibility-rule:kr:서울시-지원사업:2026-12-04:서울형-아이돌봄비-지원사업",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "selection_result",
+      "title": "서울형 아이돌봄비 지원사업 참여 민간 돌봄 서비스기관 선정결과 공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "event_at": "2026-12-04T00:00:00+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Region": [
+          "서울"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "서울형 아이돌봄비 지원사업",
+      "program_key": "selection-result:kr:서울시-지원사업:서울형-아이돌봄비-지원사업",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471619",
+      "evidence_url_present": true
+    },
+    {
+      "source": "서울시 지원사업",
+      "event_model": "application_deadline",
+      "title": "2027년 동료지원쉼터 운영기관 모집 재공고",
+      "url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471532",
+      "event_at": "2026-12-08T00:00:00+00:00",
+      "application_deadline": "2026-12-08",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 동료지원쉼터 운영기관 모집 재공고",
+      "program_key": "application-deadline:kr:서울시-지원사업:2026-12-08:2027년-동료지원쉼터-운영기관-모집-재공고",
+      "evidence_url": "https://www.seoul.go.kr/news/news_notice.do?bbsNo=277&nttNo=471532",
+      "evidence_url_present": true
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "2027년 지역산업맞춤형 일자리 지원사업 자치단체 공모",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200140",
+      "event_at": "2026-12-02T11:24:29+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 지역산업맞춤형 일자리 지원사업 자치단체 공모",
+      "program_key": "support-program-notice:kr:고용노동부-공지:2026-12-02:2027년-지역산업맞춤형-일자리-지원사업-자치단체-공모",
+      "evidence_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200140",
+      "evidence_url_present": true
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "2027년도 국민취업지원제도 청 단위 민간위탁기관 모집 공고 (시범운영)",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200099",
+      "event_at": "2026-12-02T07:29:02+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {},
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년도 국민취업지원제도 청 단위 민간위탁기관 모집 공고 (시범운영)",
+      "program_key": "support-program-notice:kr:고용노동부-공지:2026-12-02:2027년도-국민취업지원제도-청-단위-민간위탁기관-모집-공고-시범운영",
+      "evidence_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200099",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "application_deadline",
+      "title": "2027년 1학기 청년창업농 대학장학금 신청하세요!",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582409/artclView.do",
+      "event_at": "2026-01-01T00:00:00+00:00",
+      "application_deadline": "2026-01-01",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Industry": [
+          "농업",
+          "축산",
+          "제조"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 1학기 청년창업농 대학장학금 신청하세요!",
+      "program_key": "application-deadline:kr:농림축산식품부:2026-01-01:2027년-1학기-청년창업농-대학장학금-신청하세요",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582409/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "2027년 1학기 청년창업농 대학장학금 신청하세요!",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582409/artclView.do",
+      "event_at": "2026-11-29T23:52:59.493000+00:00",
+      "application_deadline": "2026-01-01",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ],
+        "Industry": [
+          "농업",
+          "축산",
+          "제조"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "2027년 1학기 청년창업농 대학장학금 신청하세요!",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-11-29:2027년-1학기-청년창업농-대학장학금-신청하세요",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582409/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "농식품부, 폭염 등에 따른 배 열과 피해농가에 재해복구비 지원",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582408/artclView.do",
+      "event_at": "2026-11-29T23:51:18.177000+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "Industry": [
+          "농업",
+          "축산"
+        ],
+        "Region": [
+          "경기",
+          "충북",
+          "충남"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "농식품부, 폭염 등에 따른 배 열과 피해농가에 재해복구비 지원",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-11-29:농식품부-폭염-등에-따른-배-열과-피해농가에-재해복구비-지원",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582408/artclView.do",
+      "evidence_url_present": true
+    },
+    {
+      "source": "농림축산식품부",
+      "event_model": "eligibility_rule",
+      "title": "위성·스마트폰을 활용한 농업 AI 솔루션으로 아시아 농업시장 공략",
+      "url": "http://www.mafra.go.kr/bbs/home/792/582404/artclView.do",
+      "event_at": "2026-11-29T23:46:27.183000+00:00",
+      "application_deadline": "",
+      "application_start_date": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "스타트업"
+        ],
+        "Industry": [
+          "농업",
+          "축산",
+          "AI"
+        ]
+      },
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "program_title": "위성·스마트폰을 활용한 농업 AI 솔루션으로 아시아 농업시장 공략",
+      "program_key": "eligibility-rule:kr:농림축산식품부:2026-11-29:위성-스마트폰을-활용한-농업-ai-솔루션으로-아시아-농업시장-공략",
+      "evidence_url": "http://www.mafra.go.kr/bbs/home/792/582404/artclView.do",
+      "evidence_url_present": true
+    }
+  ],
+  "event_model_coverage": [
+    {
+      "event_model": "support_program_notice",
+      "tracked": true,
+      "enabled_source_count": 5,
+      "disabled_source_count": 1,
+      "enabled_sources": [
+        "고용노동부 공지",
+        "고용노동부 정책",
+        "K-Startup 지원사업 공고 API",
+        "기업마당 지원사업 공고 API",
+        "서울시 경제"
+      ],
+      "disabled_sources": [
+        "정책브리핑"
+      ],
+      "disabled_source_details": [
+        {
+          "source": "정책브리핑",
+          "skip_reason": "정책브리핑 RSS(/rss/policy.xml)가 404이고, 공식 페이지가 RSS 서비스 중단을 안내한다.",
+          "reenable_gate": "키 없는 공개 RSS 또는 공고 피드가 항목을 돌려주면 다시 켠다. Cloudflare 우회는 하지 않는다."
+        }
+      ]
+    },
+    {
+      "event_model": "application_deadline",
+      "tracked": true,
+      "enabled_source_count": 2,
+      "disabled_source_count": 1,
+      "enabled_sources": [
+        "서울시 지원사업",
+        "서울시 정책뉴스"
+      ],
+      "disabled_sources": [
+        "정부24 보조금"
+      ],
+      "disabled_source_details": [
+        {
+          "source": "정부24 보조금",
+          "skip_reason": "https://www.gov.kr/robots.txt User-agent: * Disallow: / 이고, 이 공고 URL은 Allow 예외에 없다.",
+          "reenable_gate": "robots.txt가 이 URL을 Allow 한 뒤에만 다시 켠다. Disallow를 우회하지 않는다."
+        }
+      ]
+    },
+    {
+      "event_model": "eligibility_rule",
+      "tracked": true,
+      "enabled_source_count": 3,
+      "disabled_source_count": 2,
+      "enabled_sources": [
+        "고용노동부 입법예고",
+        "보조금24 공공서비스 API",
+        "금융위원회"
+      ],
+      "disabled_sources": [
+        "소상공인시장진흥공단",
+        "보건복지부"
+      ],
+      "disabled_source_details": [
+        {
+          "source": "소상공인시장진흥공단",
+          "skip_reason": "https://www.semas.or.kr/robots.txt User-agent: * Disallow: / 이고, Allow : /$ 는 루트만 허용한다.",
+          "reenable_gate": "robots.txt가 /web/board/ 공고 목록을 Allow 한 뒤에만 다시 켠다. Disallow를 우회하지 않는다."
+        },
+        {
+          "source": "보건복지부",
+          "skip_reason": "브라우저 수집이 15초 타임아웃으로 크롤 헬스 임계값에 걸렸고, 키 없는 공개 RSS를 찾지 못했다.",
+          "reenable_gate": "공개 RSS 또는 공고 목록을 안정적으로 돌려주는 공식 엔드포인트 확인 후에만 다시 켠다."
+        }
+      ]
+    },
+    {
+      "event_model": "selection_result",
+      "tracked": true,
+      "enabled_source_count": 0,
+      "disabled_source_count": 2,
+      "enabled_sources": [],
+      "disabled_sources": [
+        "K-Startup 선정결과 후보",
+        "정책브리핑"
+      ],
+      "disabled_source_details": [
+        {
+          "source": "K-Startup 선정결과 후보",
+          "skip_reason": "Backlog source only: selection result parser and fixture coverage are not ready.",
+          "reenable_gate": "Enable after browser fixture test, selection_result parser, and evidence URL checks pass."
+        },
+        {
+          "source": "정책브리핑",
+          "skip_reason": "정책브리핑 RSS(/rss/policy.xml)가 404이고, 공식 페이지가 RSS 서비스 중단을 안내한다.",
+          "reenable_gate": "키 없는 공개 RSS 또는 공고 피드가 항목을 돌려주면 다시 켠다. Cloudflare 우회는 하지 않는다."
+        }
+      ]
+    }
+  ],
+  "event_model_source_gaps": [
+    {
+      "event_model": "selection_result",
+      "tracked": true,
+      "enabled_source_count": 0,
+      "disabled_source_count": 2,
+      "enabled_sources": [],
+      "disabled_sources": [
+        "K-Startup 선정결과 후보",
+        "정책브리핑"
+      ],
+      "disabled_source_details": [
+        {
+          "source": "K-Startup 선정결과 후보",
+          "skip_reason": "Backlog source only: selection result parser and fixture coverage are not ready.",
+          "reenable_gate": "Enable after browser fixture test, selection_result parser, and evidence URL checks pass."
+        },
+        {
+          "source": "정책브리핑",
+          "skip_reason": "정책브리핑 RSS(/rss/policy.xml)가 404이고, 공식 페이지가 RSS 서비스 중단을 안내한다.",
+          "reenable_gate": "키 없는 공개 RSS 또는 공고 피드가 항목을 돌려주면 다시 켠다. Cloudflare 우회는 하지 않는다."
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "K-Startup 지원사업 공고 API: skipped_missing_env DATA_GO_KR_KSTARTUP_SERVICE_KEY",
+    "보조금24 공공서비스 API: skipped_missing_env DATA_GO_KR_SUBSIDY24_SERVICE_KEY",
+    "기업마당 지원사업 공고 API: skipped_missing_env DATA_GO_KR_BIZINFO_SERVICE_KEY",
+    "K-GAPI 공공API 현황분석: skipped_robots robots.txt disallows /hollobit/K-GAPI/commits/main.atom",
+    "Awesome MCP Korea: skipped_robots robots.txt disallows /darjeeling/awesome-mcp-korea/commits/main.atom"
+  ]
+}
